@@ -53,6 +53,17 @@ export type {
   FloatingNavbarLink,
 } from "./components/marketing/floating-navbar";
 export { TOTPValidator } from "./components/flow/totp-validator";
+export { Waitlist } from "./components/flow/waitlist";
+export type {
+  WaitlistProps,
+  WaitlistAppearance,
+} from "./components/flow/waitlist";
+export { joinWaitlist, hostedWaitlistUrl, WaitlistError } from "./lib/waitlist";
+export type {
+  JoinWaitlistOptions,
+  WaitlistErrorCode,
+  WaitlistTarget,
+} from "./lib/waitlist";
 export { SectionCard } from "./components/core/section-card";
 
 export { PricingTable } from "./components/billing/pricing-table";

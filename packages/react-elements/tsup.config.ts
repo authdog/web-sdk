@@ -1,7 +1,12 @@
 import { defineConfig } from "tsup";
 
 export default defineConfig({
-  entry: ["src/index.ts", "src/components/ui/*.tsx", "src/lib/*.ts"], // Build all entry points
+  entry: [
+    "src/index.ts",
+    "src/components/ui/*.tsx",
+    "src/lib/*.ts",
+    "!src/lib/*.test.ts",
+  ], // Build all entry points
   format: ["esm", "cjs"],
   dts: true,
   splitting: false,

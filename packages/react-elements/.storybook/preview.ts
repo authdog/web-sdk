@@ -18,7 +18,7 @@ const preview: Preview = {
         order: [
           "Introduction",
           "User Authentication",
-          ["SignUp", "SignIn", "MagicLink", "UserProfile", "Consent"],
+          ["SignUp", "Waitlist", "SignIn", "MagicLink", "UserProfile", "Consent"],
           "MFA",
           "Organizations",
           [
